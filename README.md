@@ -1,26 +1,17 @@
-# Deep Learning - Number Plate Identification (ANPR)
+# ANPR Deep Learning Assignment
 
-Automatic Number Plate Recognition using Deep Learning
+Automatic Number Plate Recognition (ANPR) system using deep learning.
 
-## Overview
-This project implements a deep learning solution for ANPR (Automatic Number Plate Recognition) as part of a Deep Learning assignment.
+## Project Structure
 
-## Files
-- `code.py` - Main implementation
-- `ANPR_Deep Learning_Assignment.pdf` - Assignment details
-- `Dataset/` - Training and testing data
+- `code.py` - Main implementation code
+- `Dataset/` - Contains training and test data (excluded from version control)
+- `ANPR_Deep Learning_Assignment.pdf` - Assignment specification
 
-## Requirements
-- Python 3.x
-- TensorFlow/Keras
-- NumPy
-- OpenCV
+## Setup
 
-## Usage
-Run the main script:
-```bash
-python code.py
-```
+Install required dependencies and run the code as documented in the assignment.
 
-## Author
-raghunandhan04
+## Notes
+
+- The Dataset folder is large and not included in the repository. Download/prepare separately.
