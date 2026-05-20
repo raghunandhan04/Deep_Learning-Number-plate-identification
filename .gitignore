@@ -33,5 +33,5 @@ wheels/
 .DS_Store
 Thumbs.db
 
-# Data (optional - uncomment if Dataset is large)
-# Dataset/
+# Data (large files excluded)
+Dataset/
